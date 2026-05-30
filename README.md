@@ -1,0 +1,2 @@
+# BooksRedcommendation
+根据学校Android课设要求，基于Android链接了mysql和idea完成课设
